@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\selenium\seleniumGrid\src\test\java\launchingBrowser\lauchingChrome.java"/>
+			<item value="D:\selenium\Testng_execution\src\main\java\Object_repo_orangeHRM\testcase3.java"/>
+			<item value="D:\selenium\TestNg\src\test\java\swagLabs\loginPageFactory.java"/>
+			<item value="D:\selenium\SeleniumUiFrameworkOrangeHRM\src\test\java\sauceTest\baseclass.java"/>
+			<item value="D:\selenium\TestNg\src\test\java\testng\depend_on_test.java"/>
+			<item value="D:\selenium\Synchronization\src\test\java\seleniumWait\explicitWait.java"/>
+			<item value="D:\selenium\popups\src\test\java\Hidden\hidden_popup.java"/>
+			<item value="D:\selenium\Dropdown\src\test\java"/>
+			<item value="D:\selenium\Interrogation_API\src\test\java\WebDriverIntrogationMethods\getwindowhand.java"/>
+			<item value="D:\selenium\NavigationAPI\src\test\java\Navigation\Interact_web.java"/>
+			<item value="D:\selenium\selenium\pom.xml"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.pec"/>
+			<item value="com.pec.seleniumGriddemo"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="selenium_framework"/>
+			<item value="seleniumGrid"/>
+			<item value="Parameterization"/>
+			<item value="Testng_execution"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

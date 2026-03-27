@@ -1,0 +1,35 @@
+package extentReports;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+import Orange_pom.dashBoardPage;
+import Orange_pom.login;
+import generic_utility.WebDriverUtility;
+import generic_utility.screenShotUtility;
+
+public class testReportsUsingUtility {
+	@Test
+	public void test() throws InterruptedException {
+		WebDriver driver=new ChromeDriver();
+		WebDriverUtility wu=new WebDriverUtility(driver);
+		login lp=new login(driver);
+		dashBoardPage dsp=new dashBoardPage(driver);
+		screenShotUtility ssu=new screenShotUtility();
+
+		wu.configMaximizedBrowser();
+		wu.waitForElementsToLoad(10);
+		wu.navigateToApplication("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+		lp.entercred("Admin", "admin123");
+		Thread.sleep(5000);
+		
+		System.out.println(ssu.captureScreenshot(driver,"checkDriver"));
+		
+		WebElement recuritment=dsp.getRecruitmentlink();
+		System.out.println(ssu.captureScreenshot(recuritment,"recuritment"));
+		
+	}
+
+}
